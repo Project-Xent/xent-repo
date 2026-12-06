@@ -15,6 +15,7 @@ package("fluxent")
     add_versions("0.3.3", "a586b5eedf8996046413429a4142757d10305011")
     add_versions("0.4.0", "e7db581d2777b159544982c1057a06c3b0b987f4")
     add_versions("0.4.1", "330985260e9c735ed247e0198edee0d9d5a704de")
+    add_versions("0.4.2", "6481a01113fb269eb93c251a96dff4db93c30add")
 
     if not is_plat("windows", "mingw") then
         set_isbuilt(false)
