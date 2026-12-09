@@ -14,6 +14,7 @@ package("xent-kit")
     add_versions("0.4.0", "7f8ce944e06979cd8c9d33dd788d17ad334ebb3e")
     add_versions("0.4.1", "bc2a38517bd3d0b6b98a84aa5c2063b1f7f6f806")
     add_versions("0.4.2", "b17412cf056c67923482825c1ab32f2c4681e784")
+    add_versions("0.4.3", "07e15c0a30e455bdf9e5c60a370ea6e2a0e83b1a")
 
     on_load(function (package)
         package:add("deps", "xent-core " .. package:version():rawstr())

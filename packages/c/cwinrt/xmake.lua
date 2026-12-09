@@ -12,6 +12,7 @@ package("cwinrt")
     add_versions("0.4.0", "7cd1c44a449e996b7d78fa3e7ceb32a904d0d954")
     add_versions("0.4.1", "85a5e6135f572cd889d58bc9a4592aab7bf7021d")
     add_versions("0.4.2", "6ed87a081de5381cdf7798f52eb5883d86649bc4")
+    add_versions("0.4.3", "f8975813d3720341676c3340887963e2b648dd78")
 
     if not is_plat("windows", "mingw") then
         set_isbuilt(false)
